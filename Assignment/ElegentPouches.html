@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elegant Pouch Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in { animation: fadeInUp 0.8s ease forwards; opacity: 0; }
+  </style>
+</head>
+<body class="font-sans bg-[#f8f6f4] text-gray-800 scroll-smooth">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 left-0 right-0 bg-white/90 backdrop-blur-md shadow-md z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-2xl md:text-3xl font-serif text-[#b66e4a] font-semibold">Elegant Pouch Studio</h1>
+      <nav class="hidden md:flex space-x-6 text-base font-medium">
+        <a href="#home" class="hover:text-[#b66e4a] transition-colors">Home</a>
+        <a href="#products" class="hover:text-[#b66e4a] transition-colors">Products</a>
+        <a href="#about" class="hover:text-[#b66e4a] transition-colors">About</a>
+        <a href="#contact" class="hover:text-[#b66e4a] transition-colors">Contact</a>
+      </nav>
+      <!-- Mobile menu toggle -->
+      <div class="md:hidden">
+        <button id="menu-toggle" class="text-[#b66e4a] focus:outline-none text-2xl">☰</button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 flex flex-col space-y-2">
+      <a href="#home" class="hover:text-[#b66e4a]">Home</a>
+      <a href="#products" class="hover:text-[#b66e4a]">Products</a>
+      <a href="#about" class="hover:text-[#b66e4a]">About</a>
+      <a href="#contact" class="hover:text-[#b66e4a]">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="h-screen flex flex-col justify-center items-center text-center px-6 bg-gradient-to-b from-[#faf7f5] to-[#f5eee8] pt-28 fade-in">
+    <h2 class="text-3xl sm:text-4xl md:text-5xl font-serif text-[#b66e4a] mb-4 font-bold">Luxury in Every Stitch</h2>
+    <p class="max-w-2xl text-gray-600 mb-8 text-base sm:text-lg md:text-xl">Discover handcrafted satin pouches made with elegance, care, and a touch of tradition. Perfect for gifting or personal keepsakes.</p>
+    <a href="#products" class="bg-[#b66e4a] text-white px-8 py-3 rounded-full shadow-md hover:bg-[#a15f3f] transition font-semibold">Explore Collection</a>
+  </section>
+
+  <!-- Product Section -->
+  <section id="products" class="py-20 bg-[#f8f6f4] px-6 md:px-12 fade-in">
+    <h3 class="text-3xl sm:text-4xl font-serif text-[#b66e4a] mb-12 text-center font-semibold">Our Signature Collection</h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-7xl mx-auto items-center">
+
+      <!-- Product Images -->
+      <div class="flex flex-col items-center">
+        <!-- Main Image -->
+        <img src="ChatGPT Image Oct 26, 2025, 12_01_10 PM.png" 
+             alt="Elegant pouch hero" 
+             class="w-11/12 sm:w-10/12 md:w-9/12 lg:w-full h-80 sm:h-96 md:h-[28rem] lg:h-[32rem] object-contain mx-auto rounded-xl shadow-xl" />
+
+        <!-- Thumbnail Images -->
+        <!-- <div class="flex gap-3 mt-6 justify-center flex-wrap">
+          <img src="WhatsApp Image 2025-10-26 at 10.23.42 (1).jpeg" alt="pouch 1" class="w-20 sm:w-24 h-16 object-cover rounded-lg hover:opacity-90 transition" />
+          <img src="WhatsApp Image 2025-10-26 at 10.23.42.jpeg" alt="pouch 2" class="w-20 sm:w-24 h-16 object-cover rounded-lg hover:opacity-90 transition" />
+          <img src="WhatsApp Image 2025-10-26 at 10.23.43.jpeg" alt="pouch 3" class="w-20 sm:w-24 h-16 object-cover rounded-lg hover:opacity-90 transition" />
+        </div> -->
+      </div>
+
+      <!-- Product Details -->
+      <div class="text-left md:pl-8 flex flex-col justify-center mt-8 md:mt-0">
+        <h4 class="text-xl sm:text-2xl md:text-3xl font-serif mb-3 font-semibold">Handcrafted Satin Drawstring Pouches — Set of 2</h4>
+        <p class="text-lg sm:text-xl md:text-2xl text-[#b66e4a] font-semibold mb-4">₹299</p>
+        <p class="text-sm sm:text-base md:text-lg text-gray-600 mb-6">Premium satin pouches with elegant trim and secure drawstring — perfect for gifts, jewelry, or keepsakes.</p>
+        <ul class="list-disc list-inside text-sm sm:text-base text-gray-700 space-y-2 mb-6">
+          <li>Soft satin fabric with embroidered motif</li>
+          <li>Double drawstring closure with gold beadwork</li>
+          <li>Lightweight and foldable</li>
+          <li>Available in multiple colors</li>
+        </ul>
+        <a href="#contact" class="bg-[#b66e4a] text-white px-8 py-3 rounded-full w-fit hover:bg-[#a15f3f] transition font-semibold">Buy Now</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-white px-6 text-center fade-in">
+    <h3 class="text-3xl sm:text-4xl font-serif text-[#b66e4a] mb-8 font-semibold">About Elegant Pouch Studio</h3>
+    <p class="max-w-3xl mx-auto text-gray-600 leading-relaxed text-base sm:text-lg md:text-xl">At Elegant Pouch Studio, we believe every product should tell a story of grace and craftsmanship. Our satin pouches are lovingly made by local artisans, blending traditional artistry with modern aesthetics. We take pride in creating accessories that are both functional and timelessly beautiful.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-[#f7f3ef] px-6 text-center fade-in">
+    <h3 class="text-3xl sm:text-4xl font-serif text-[#b66e4a] mb-8 font-semibold">Get in Touch</h3>
+    <p class="text-gray-600 mb-6 text-base sm:text-lg">Interested in our collection? Reach out to us today.</p>
+    <form class="max-w-md mx-auto flex flex-col gap-4">
+      <input type="text" placeholder="Your Name" class="border rounded-full py-3 px-4 text-base focus:outline-none focus:ring-2 focus:ring-[#b66e4a]" />
+      <input type="email" placeholder="Your Email" class="border rounded-full py-3 px-4 text-base focus:outline-none focus:ring-2 focus:ring-[#b66e4a]" />
+      <textarea placeholder="Your Message" rows="5" class="border rounded-2xl py-3 px-4 text-base focus:outline-none focus:ring-2 focus:ring-[#b66e4a]"></textarea>
+      <button type="submit" class="bg-[#b66e4a] text-white py-3 px-8 rounded-full hover:bg-[#a15f3f] transition font-semibold">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#eaddd3] py-6 text-center text-sm sm:text-base text-gray-700">
+    © <span id="year"></span> Elegant Pouch Studio · Crafted with care and elegance
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>
